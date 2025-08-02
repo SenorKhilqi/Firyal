@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Flexbox dan CSS Grid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .navigation {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .nav-link {
+            display: inline-block;
+            margin: 0 15px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .nav-link:hover {
+            background-color: #2980b9;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .description {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .exercise-list {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .exercise-list h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .exercise-list ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .exercise-list li {
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #ecf0f1;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+    </style>
+</head>
+<body>
+    <h1>Latihan Flexbox dan CSS Grid</h1>
+    
+    <div class="navigation">
+        <a href="flexbox-exercises.html" class="nav-link">Latihan Flexbox</a>
+        <a href="grid-exercises.html" class="nav-link">Latihan CSS Grid</a>
+    </div>
+    
+    <div class="description">
+        <p>Selamat datang di latihan Flexbox dan CSS Grid! Proyek ini berisi latihan-latihan praktis untuk memahami konsep layout modern dalam CSS.</p>
+    </div>
+    
+    <div class="exercise-list">
+        <h2>Daftar Latihan Flexbox:</h2>
+        <ul>
+            <li><strong>Latihan 1:</strong> Container dengan 3 kotak sejajar (justify-content: flex-start, align-items: center)</li>
+            <li><strong>Latihan 2:</strong> Flex wrap dengan 2 baris (flex-wrap: wrap, lebar 30%, margin 10px)</li>
+            <li><strong>Latihan 3:</strong> Tiga kotak dengan flex-grow untuk memenuhi lebar container</li>
+        </ul>
+        
+        <h2></h2>Daftar Latihan CSS Grid:</h2>
+        <ul>
+            <li><strong>Latihan 1:</strong> Layout halaman dengan grid 3x3 (header, sidebar, content, footer)</li>
+            <li><strong>Latihan 2:</strong> Galeri foto 3 kolom, 2 baris dengan gap 10px</li>
+            <li><strong>Latihan 3:</strong> Area spanning menggunakan grid-column dan grid-row</li>
+        </ul>
+    </div>
+</body>
+</html>
